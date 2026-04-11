@@ -192,7 +192,7 @@ dbt test → validate data
 * scheduler
 * daemon
 
-Key Learnings
+# Key Learnings
 
 * Built an end-to-end telecom data pipeline using AWS S3, Snowflake, dbt, and Dagster
 * Designed a medallion architecture (RAW, STAGING, ANALYTICS) for scalable data modeling
