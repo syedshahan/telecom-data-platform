@@ -1,6 +1,6 @@
-# 🧾 Telecom Data Platform (End-to-End Data Engineering Project)
+# Telecom Data Platform (End-to-End Data Engineering Project)
 
-## 🚀 Overview
+## Overview
 
 Built a **modern ELT data pipeline** using:
 
@@ -11,7 +11,7 @@ Built a **modern ELT data pipeline** using:
 
 The pipeline processes telecom data (users, recharge, usage) and produces **business KPIs and user segmentation**.
 
-# 🧠 Architecture
+# Architecture
 
 ```
 S3 (Raw Data Lake)
@@ -27,7 +27,7 @@ dbt (modular transformations + tests)
 Dagster (orchestration + scheduling)
 ```
 
-# ☁️ Data Lake (AWS S3)
+# Data Lake (AWS S3)
 
 ### Structure
 
@@ -44,7 +44,7 @@ raw/
 * Industry standard for raw data
 * Decouples ingestion from compute
 
-# 🧱 Snowflake Design (Core of Project)
+# Snowflake Design (Core of Project)
 
 ## Medallion Architecture
 
@@ -54,7 +54,7 @@ raw/
 | STAGING   | Clean & standardize | Fix data issues    |
 | ANALYTICS | Business-ready      | Facts + Dimensions |
 
-# 📥 RAW Layer (Ingestion)
+# RAW Layer (Ingestion)
 
 ### What happens here:
 
@@ -67,7 +67,7 @@ raw/
 * Easy debugging
 * Reprocessing capability
 
-# 🧼 STAGING Layer (Transformation Layer 1)
+# STAGING Layer (Transformation Layer 1)
 
 ### What you did:
 
@@ -83,7 +83,7 @@ raw/
 
 ---
 
-# 🧠 ANALYTICS Layer (Business Layer)
+# ANALYTICS Layer (Business Layer)
 
 This is where **real value is created**.
 
@@ -140,7 +140,7 @@ Low Value → low spend
 Inactive → no activity  
 ```
 
-# 🔁 dbt Layer (Modern Transformation Layer)
+# dbt Layer (Modern Transformation Layer)
 
 
 ## What dbt does:
